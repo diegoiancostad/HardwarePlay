@@ -1,0 +1,132 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#050816;
+  color:#fff;
+}
+
+.guias-page{
+  width:100%;
+  min-height:100vh;
+  padding:80px 7%;
+}
+
+/* TOPO */
+
+.topo{
+  text-align:center;
+  margin-bottom:70px;
+}
+
+.voltar{
+  display:inline-block;
+  margin-bottom:20px;
+  text-decoration:none;
+  color:#8b5cf6;
+  font-weight:700;
+}
+
+.topo h1{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+.topo p{
+  color:#b3b3c3;
+}
+
+/* CATEGORIAS */
+
+.categoria{
+  margin-bottom:70px;
+}
+
+.categoria h2{
+  margin-bottom:30px;
+  color:#8b5cf6;
+  font-size:2rem;
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#0b1023;
+  border:1px solid rgba(139,92,246,.25);
+  border-radius:20px;
+  padding:30px;
+  text-decoration:none;
+  color:#fff;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#8b5cf6;
+  box-shadow:0 0 20px rgba(139,92,246,.3);
+}
+
+.card h3{
+  margin-bottom:15px;
+}
+
+.card p{
+  color:#b3b3c3;
+  line-height:1.6;
+}
+
+/* VIDEOS */
+
+.videos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+.videos iframe{
+  width:100%;
+  height:300px;
+  border:none;
+  border-radius:20px;
+}
+
+/* CURIOSIDADES */
+
+.curiosidades{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.info-box{
+  background:#0b1023;
+  border:1px solid rgba(139,92,246,.25);
+  border-radius:20px;
+  padding:30px;
+  transition:.3s;
+}
+
+.info-box:hover{
+  transform:translateY(-5px);
+  border-color:#8b5cf6;
+  box-shadow:0 0 20px rgba(139,92,246,.3);
+}
+
+.info-box h3{
+  margin-bottom:15px;
+}
+
+.info-box p{
+  color:#b3b3c3;
+  line-height:1.6;
+}

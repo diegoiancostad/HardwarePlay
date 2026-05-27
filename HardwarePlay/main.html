@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HardwarePlay</title>
+
+  <link rel="stylesheet" href="main.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo">
+
+      <div class="logo-icon">⚡</div>
+
+      <div id="inicio">
+        <h2>MONTE SEU PC</h2>
+        <span>DO ZERO AO POWER</span>
+      </div>
+
+    </div>
+
+    <nav class="nav">
+      <a href="#inicio" class="active">INÍCIO</a>
+      <a href="#pecas">PEÇAS</a>
+      <a href="#montagem">MONTAGEM</a>
+      <a href="guias.html">GUIAS</a>
+      <a href="faq.html">DÚVIDAS</a>
+      <a href="sobre.html">SOBRE</a>
+    </nav>
+
+    <button class="build-btn">
+      MONTE AGORA
+    </button>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+
+      <h1>
+        ENTENDA CADA PEÇA.<br>
+        MONTE COM <span>CONFIANÇA.</span>
+      </h1>
+
+      <p>
+        Aprenda as funções de cada componente
+        de um computador e veja o passo a passo
+        completo para montar o seu.
+      </p>
+
+      <div class="features">
+
+        <div class="feature-card">
+
+          <div class="feature-icon purple">📖</div>
+
+          <div>
+            <h3>Aprenda</h3>
+
+            <p>
+              Entenda a função de cada peça
+              dentro do computador.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="feature-card">
+
+          <div class="feature-icon blue">🛠</div>
+
+          <div>
+            <h3>Monte</h3>
+
+            <p>
+              Siga o passo a passo detalhado
+              e monte sem medo.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="feature-card">
+
+          <div class="feature-icon green">✔</div>
+
+          <div>
+            <h3>Evolua</h3>
+
+            <p>
+              Dicas, recomendações e upgrades
+              para elevar seu setup.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <button class="start-btn">
+        COMEÇAR MONTAGEM →
+      </button>
+
+    </div>
+
+    <!-- CENTER -->
+<div class="hero-center">
+
+  <div class="pc-container">
+
+    <img id="pecas"
+      src="C:\Users\joaoc\OneDrive\Imagens\Capturas de tela\imagem diagrama pc.png"
+      alt="PC Gamer"
+    >
+
+    <!-- MENU HAMBURGUER -->
+    <button class="menu-btn" id="menuBtn">
+      ☰
+    </button>
+
+    <!-- MENU -->
+    <div class="side-menu" id="sideMenu">
+
+      <button onclick="changeCard(0)">CPU</button>
+      <button onclick="changeCard(1)">GPU</button>
+      <button onclick="changeCard(2)">RAM</button>
+      <button onclick="changeCard(3)">SSD</button>
+      <button onclick="changeCard(4)">Placa-Mãe</button>
+      <button onclick="changeCard(5)">Fonte</button>
+      <button onclick="changeCard(6)">Cooler</button>
+      <button onclick="changeCard(7)">Gabinete</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- RIGHT -->
+<div class="hero-right">
+
+      <!-- CARD -->
+      <div class="info-card">
+
+        <div class="chip-icon" id="cardIcon">
+          ▣
+        </div>
+
+        <h2 id="cardTitle">
+          PROCESSADOR (CPU)
+        </h2>
+
+        <p id="cardDescription">
+          O processador é o cérebro do computador.
+        </p>
+
+        <h3>
+          FUNÇÕES PRINCIPAIS
+        </h3>
+
+        <ul id="cardList">
+
+          <li>
+            Executa programas
+          </li>
+
+        </ul>
+
+        <h3>
+          DICA
+        </h3>
+
+        <p id="cardTip">
+          Utilize um bom cooler.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PASSOS -->
+  <section class="steps">
+
+    <div class="title">
+
+      <h2 id="montagem">
+        PASSO A PASSO DA MONTAGEM
+      </h2>
+
+      <p>
+        Um guia completo, detalhado e fácil de seguir.
+      </p>
+
+    </div>
+
+    <div class="carousel-container">
+
+      <button class="carousel-btn left">
+        ❮
+      </button>
+
+      <div class="carousel">
+
+        <!-- CARD 1 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1587202372616-b43abea06c2a?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>1</span>
+
+            <h3>PREPARE O ESPAÇO</h3>
+
+            <p>
+              Organize suas ferramentas
+              e componentes em um ambiente
+              limpo e seguro.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1591799265444-d66432b91588?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>2</span>
+
+            <h3>INSTALE A CPU</h3>
+
+            <p>
+              Coloque o processador
+              corretamente no socket.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>3</span>
+
+            <h3>INSTALE A RAM</h3>
+
+            <p>
+              Encaixe os módulos de memória
+              nos slots corretos.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>4</span>
+
+            <h3>INSTALE O COOLER</h3>
+
+            <p>
+              Fixe o cooler corretamente
+              sobre a CPU.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1591489378430-ef2f4c626b35?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>5</span>
+
+            <h3>PLACA DE VÍDEO</h3>
+
+            <p>
+              Instale a GPU no slot PCIe.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1624705002806-5d72df19c3ad?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>6</span>
+
+            <h3>CONECTE A FONTE</h3>
+
+            <p>
+              Ligue todos os cabos
+              corretamente.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="step-card">
+
+          <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?q=80&w=1200&auto=format&fit=crop">
+
+          <div class="step-content">
+
+            <span>7</span>
+
+            <h3>FINALIZE</h3>
+
+            <p>
+              Organize os cabos
+              e feche o gabinete.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <button class="carousel-btn right">
+        ❯
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+
+</body>
+</html>

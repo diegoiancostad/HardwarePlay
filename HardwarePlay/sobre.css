@@ -1,0 +1,103 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#050816;
+  color:#fff;
+}
+
+.sobre-page{
+  width:100%;
+  min-height:100vh;
+  padding:80px 7%;
+}
+
+/* TOPO */
+
+.sobre-header{
+  text-align:center;
+  margin-bottom:70px;
+}
+
+.voltar{
+  display:inline-block;
+  margin-bottom:20px;
+  text-decoration:none;
+  color:#8b5cf6;
+  font-weight:700;
+}
+
+.sobre-header h1{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+.sobre-header p{
+  color:#b3b3c3;
+}
+
+/* CONTAINER */
+
+.sobre-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+/* CARDS */
+
+.sobre-card{
+  background:#0b1023;
+  border:1px solid rgba(139,92,246,.25);
+  border-radius:22px;
+  padding:35px;
+  transition:.3s;
+}
+
+.sobre-card:hover{
+  transform:translateY(-5px);
+  border-color:#8b5cf6;
+  box-shadow:0 0 20px rgba(139,92,246,.3);
+}
+
+.sobre-card h2{
+  margin-bottom:20px;
+  color:#8b5cf6;
+}
+
+.sobre-card p{
+  color:#c4c4d4;
+  line-height:1.8;
+  margin-bottom:15px;
+}
+
+.sobre-card ul{
+  padding-left:20px;
+}
+
+.sobre-card li{
+  margin-bottom:12px;
+  color:#c4c4d4;
+}
+
+.agradecimentos{
+  grid-column:span 2;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+  .sobre-header h1{
+    font-size:2.2rem;
+  }
+
+  .agradecimentos{
+    grid-column:span 1;
+  }
+
+}

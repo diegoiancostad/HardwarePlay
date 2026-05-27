@@ -1,0 +1,902 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* =========================
+   HTML / BODY
+========================= */
+
+html,
+body{
+  width:100%;
+  min-height:100%;
+
+  overflow-x:hidden;
+  overflow-y:auto;
+
+  font-family:'Inter', sans-serif;
+
+  background:#05060b;
+  color:white;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+  display:flex;
+  flex-direction:column;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+  min-height:70px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:20px 2vw;
+
+  border-bottom:1px solid rgba(255,255,255,0.06);
+
+  background:#070910;
+
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:0.8vw;
+}
+
+.logo-icon{
+  width:2.5vw;
+  height:2.5vw;
+
+  min-width:42px;
+  min-height:42px;
+
+  border-radius:10px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:linear-gradient(135deg,#6d3dff,#2d7cff);
+
+  font-size:1.2vw;
+}
+
+.logo h2{
+  font-size:1.4vw;
+  font-family:'Rajdhani', sans-serif;
+}
+
+.logo span{
+  font-size:0.55vw;
+  color:#8f97bb;
+  letter-spacing:1px;
+}
+
+.nav{
+  display:flex;
+  gap:2vw;
+  flex-wrap:wrap;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#d0d4e7;
+  font-size:0.75vw;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.nav a:hover,
+.nav .active{
+  color:#7b5cff;
+}
+
+.build-btn{
+  border:none;
+  padding:0.8vw 1.5vw;
+  border-radius:12px;
+
+  font-size:0.7vw;
+  font-weight:700;
+
+  color:white;
+
+  background:linear-gradient(135deg,#7a4dff,#2f7cff);
+
+  cursor:pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  flex:1;
+
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr 0.75fr;
+
+  gap:1.5vw;
+
+  padding:2vh 2vw;
+
+  overflow:visible;
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.hero-left{
+  display:flex;
+  flex-direction:column;
+  gap:1.5vh;
+}
+
+.hero-left h1{
+  font-family:'Rajdhani', sans-serif;
+  font-size:3vw;
+  line-height:0.95;
+}
+
+.hero-left h1 span{
+  color:#745cff;
+}
+
+.hero-left > p{
+  color:#b2b8d3;
+  font-size:0.95vw;
+  line-height:1.6;
+}
+
+.features{
+  display:flex;
+  flex-direction:column;
+  gap:1vh;
+
+  margin-top:1vh;
+}
+
+.feature-card{
+  display:flex;
+  align-items:flex-start;
+  gap:1vw;
+
+  background:#0c1018;
+
+  border:1px solid rgba(255,255,255,0.05);
+
+  border-radius:18px;
+
+  padding:1vw;
+}
+
+.feature-icon{
+  width:2.8vw;
+  height:2.8vw;
+
+  min-width:45px;
+  min-height:45px;
+
+  border-radius:12px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:1.1vw;
+}
+
+.purple{
+  background:rgba(127,92,255,0.12);
+  color:#7f5cff;
+}
+
+.blue{
+  background:rgba(0,162,255,0.12);
+  color:#2ea0ff;
+}
+
+.green{
+  background:rgba(0,255,170,0.12);
+  color:#00ffb3;
+}
+
+.feature-card h3{
+  font-size:0.9vw;
+  margin-bottom:0.4vh;
+}
+
+.feature-card p{
+  color:#aeb4ce;
+  font-size:0.72vw;
+  line-height:1.5;
+}
+
+/* BOTÃO */
+
+.start-btn{
+  margin-top:1vh;
+
+  width:100%;
+
+  padding:1vw;
+
+  border:none;
+  border-radius:16px;
+
+  background:linear-gradient(135deg,#7d4dff,#347bff);
+
+  color:white;
+
+  font-size:0.9vw;
+  font-weight:700;
+
+  cursor:pointer;
+
+  display:block;
+}
+
+/* =========================
+   CENTER
+========================= */
+
+.hero-center{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.pc-container{
+  position:relative;
+}
+
+.menu-btn{
+  position:absolute;
+
+  top:20px;
+  right:-70px;
+
+  width:55px;
+  height:55px;
+
+  border:none;
+  border-radius:15px;
+
+  background:#111;
+  color:white;
+
+  font-size:26px;
+  cursor:pointer;
+
+  transition:0.3s;
+  z-index:1000;
+}
+
+.menu-btn:hover{
+  transform:scale(1.08);
+}
+
+.side-menu{
+  position:absolute;
+
+  top:90px;
+  right:-70px;
+
+  display:none;
+  flex-direction:column;
+  gap:10px;
+
+  background:#111;
+
+  padding:15px;
+
+  border-radius:18px;
+
+  z-index:1000;
+}
+
+.side-menu.active{
+  display:flex;
+}
+
+/* IMAGEM DO PC */
+
+.pc-container img{
+  width:100%;
+  max-width:800px;
+
+  object-fit:contain;
+
+  border-radius:20px;
+
+  box-shadow:0 0 40px rgba(112,86,255,0.25);
+}
+
+/* =========================
+   PONTOS
+========================= */
+
+.point{
+  width:2vw;
+  height:2vw;
+
+  min-width:30px;
+  min-height:30px;
+
+  border-radius:50%;
+
+  position:absolute;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#7b5cff;
+
+  font-size:1vw;
+  font-weight:700;
+
+  box-shadow:0 0 20px #7b5cff;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.point:hover{
+  transform:scale(1.15);
+}
+
+/* POSIÇÕES ALINHADAS */
+
+.point1{ 
+  top:23%;   /*cooler*/
+  left:40%;
+}
+
+.point2{
+  top:55%;   /*placa de video*/
+  left:30%;
+}
+
+.point3{
+  top:44%;    /*CPU*/
+  right:60%;
+}
+
+.point4{
+  top:52%;     /*placa-mãe*/
+  right:50%;
+}
+
+.point5{
+  bottom:25%;   /*fonte de alimentação*/
+  right:57%;
+}
+
+.hint{
+  margin-top:1vh;
+  color:#959dbc;
+  font-size:0.7vw;
+}
+
+/* =========================
+   RIGHT
+========================= */
+
+.info-card{
+  background:#0d1018;
+
+  border:1px solid rgba(127,92,255,0.25);
+
+  border-radius:24px;
+
+  padding:1.5vw;
+
+  height:fit-content;
+}
+
+.chip-icon{
+  font-size:3vw;
+  color:#7d5cff;
+
+  margin-bottom:1vh;
+}
+
+.info-card h2{
+  font-size:2vw;
+  font-family:'Rajdhani', sans-serif;
+
+  margin-bottom:1vh;
+}
+
+.info-card p{
+  color:#c0c6df;
+  font-size:0.78vw;
+  line-height:1.7;
+
+  margin-bottom:1.5vh;
+}
+
+.info-card h3{
+  color:#7b5cff;
+
+  margin-bottom:1vh;
+
+  font-size:0.9vw;
+}
+
+.info-card ul{
+  padding-left:1vw;
+
+  margin-bottom:1.5vh;
+}
+
+.info-card li{
+  font-size:0.72vw;
+  color:#d9def1;
+
+  margin-bottom:0.8vh;
+}
+
+/* =========================
+   STEPS
+========================= */
+
+.steps{
+  min-height:30vh;
+
+  padding:2vh 2vw 3vh;
+
+  display:flex;
+  flex-direction:column;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:2vh;
+}
+
+.title h2{
+  font-family:'Rajdhani', sans-serif;
+  font-size:2vw;
+}
+
+.title p{
+  color:#9ca4c5;
+  font-size:0.75vw;
+}
+
+/* =========================
+   CAROUSEL
+========================= */
+
+.carousel-container{
+  position:relative;
+
+  width:100%;
+
+  display:flex;
+  align-items:center;
+}
+
+.carousel-btn{
+  width:2.2vw;
+  height:2.2vw;
+
+  min-width:35px;
+  min-height:35px;
+
+  border:none;
+  border-radius:50%;
+
+  background:#141827;
+
+  color:white;
+
+  cursor:pointer;
+
+  z-index:10;
+
+  transition:0.3s;
+}
+
+.carousel-btn:hover{
+  background:#7b5cff;
+  transform:scale(1.08);
+}
+
+.left{
+  margin-right:0.8vw;
+}
+
+.right{
+  margin-left:0.8vw;
+}
+
+.carousel{
+  display:flex;
+  gap:1vw;
+
+  overflow-x:auto;
+  overflow-y:hidden;
+
+  scroll-behavior:smooth;
+
+  scrollbar-width:none;
+
+  width:100%;
+
+  padding-bottom:10px;
+}
+
+.carousel::-webkit-scrollbar{
+  display:none;
+}
+
+/* =========================
+   STEP CARD
+========================= */
+
+.step-card{
+  min-width:14vw;
+  max-width:14vw;
+
+  min-height:320px;
+
+  background:#0b0f17;
+
+  border:1px solid rgba(255,255,255,0.05);
+
+  border-radius:18px;
+
+  overflow:hidden;
+
+  flex-shrink:0;
+
+  transition:0.3s;
+}
+
+.step-card:hover{
+  transform:translateY(-4px);
+  border-color:#7b5cff;
+}
+
+.step-card img{
+  width:100%;
+  height:55%;
+
+  object-fit:cover;
+}
+
+/* =========================
+   STEP CONTENT
+========================= */
+
+.step-content{
+  padding:0.8vw;
+}
+
+.step-content span{
+  width:1.8vw;
+  height:1.8vw;
+
+  min-width:28px;
+  min-height:28px;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#7b5cff;
+
+  font-size:0.75vw;
+  font-weight:700;
+
+  margin-bottom:0.8vh;
+}
+
+.step-content h3{
+  font-size:0.72vw;
+  margin-bottom:0.8vh;
+}
+
+.step-content p{
+  font-size:0.62vw;
+  line-height:1.5;
+
+  color:#afb6d1;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:1400px){
+
+  .hero{
+    grid-template-columns:1fr;
+  }
+
+  .hero-left h1{
+    font-size:60px;
+  }
+
+  .steps{
+    min-height:auto;
+  }
+
+  .step-card{
+    min-width:260px;
+    max-width:260px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .header{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+  }
+
+  .nav{
+    justify-content:center;
+  }
+
+  .hero{
+    grid-template-columns:1fr;
+  }
+
+  .hero-left h1{
+    font-size:42px;
+  }
+
+  .logo h2{
+    font-size:24px;
+  }
+
+  .logo span,
+  .nav a,
+  .feature-card p,
+  .info-card p,
+  .step-content p{
+    font-size:14px;
+  }
+
+  .feature-card h3,
+  .step-content h3{
+    font-size:16px;
+  }
+
+  .info-card h2{
+    font-size:32px;
+  }
+
+  .title h2{
+    font-size:32px;
+  }
+
+  .step-card{
+    min-width:85%;
+    max-width:85%;
+  }
+
+  .build-btn,
+  .start-btn{
+    padding:14px 20px;
+    font-size:14px;
+  }
+
+}
+
+.menu-btn{
+  position:absolute;
+  top:20px;
+  right:20px;
+
+  width:50px;
+  height:50px;
+
+  border:none;
+  border-radius:12px;
+
+  background:#111;
+  color:#fff;
+
+  font-size:24px;
+  cursor:pointer;
+
+  z-index:1000;
+}
+
+.side-menu{
+  position:absolute;
+  top:80px;
+  right:20px;
+
+  display:none;
+  flex-direction:column;
+  gap:10px;
+
+  background:#111;
+  padding:15px;
+  border-radius:15px;
+
+  z-index:1000;
+}
+
+.side-menu.active{
+  display:flex;
+}
+
+.side-menu button{
+  border:none;
+  padding:10px 15px;
+
+  border-radius:10px;
+
+  background:#222;
+  color:white;
+
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.side-menu button:hover{
+  background:#444;
+}
+
+.menu-btn{
+  position:absolute;
+
+  top:20px;
+  right:-80px;
+
+  width:60px;
+  height:60px;
+
+  border:none;
+  border-radius:18px;
+
+  background:rgba(20,20,30,0.95);
+
+  backdrop-filter:blur(10px);
+
+  color:#8b5cf6;
+
+  font-size:28px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  box-shadow:
+    0 0 15px rgba(139,92,246,0.35),
+    0 0 35px rgba(59,130,246,0.18);
+
+  border:1px solid rgba(139,92,246,0.3);
+
+  transition:0.3s ease;
+
+  z-index:1000;
+}
+
+.menu-btn:hover{
+
+  transform:
+    translateY(-4px)
+    scale(1.05);
+
+  color:#ffffff;
+
+  background:linear-gradient(
+    135deg,
+    rgba(139,92,246,0.25),
+    rgba(59,130,246,0.25)
+  );
+
+  box-shadow:
+    0 0 25px rgba(139,92,246,0.6),
+    0 0 45px rgba(59,130,246,0.35);
+}
+
+.side-menu{
+  position:absolute;
+
+  top:90px;
+  right:-80px;
+
+  width:220px;
+
+  display:none;
+  flex-direction:column;
+  gap:12px;
+
+  padding:18px;
+
+  border-radius:22px;
+
+  background:rgba(15,15,25,0.96);
+
+  backdrop-filter:blur(14px);
+
+  border:1px solid rgba(139,92,246,0.2);
+
+  box-shadow:
+    0 0 20px rgba(139,92,246,0.25),
+    0 0 40px rgba(59,130,246,0.12);
+
+  z-index:1000;
+}
+
+.side-menu.active{
+  display:flex;
+}
+
+.side-menu button{
+
+  width:100%;
+
+  border:none;
+  border-radius:14px;
+
+  padding:14px;
+
+  background:rgba(255,255,255,0.04);
+
+  color:#f3f4f6;
+
+  font-family:'Rajdhani', sans-serif;
+  font-size:18px;
+  font-weight:600;
+
+  letter-spacing:1px;
+
+  cursor:pointer;
+
+  transition:0.3s ease;
+}
+
+.side-menu button:hover{
+
+  background:linear-gradient(
+    135deg,
+    rgba(139,92,246,0.25),
+    rgba(59,130,246,0.25)
+  );
+
+  color:#ffffff;
+
+  transform:translateX(6px);
+
+  box-shadow:
+    0 0 15px rgba(139,92,246,0.35);
+}
